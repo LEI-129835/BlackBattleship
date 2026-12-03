@@ -8,6 +8,7 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.JavascriptExecutor;
 
 import java.time.Duration;
 import java.util.logging.Level;
@@ -39,6 +40,7 @@ public class MainPageTest {
     @Test
     public void search() throws InterruptedException {
         Thread.sleep(3000);
+        ((JavascriptExecutor) driver).executeScript("window.scrollTo(0, 0);");
         mainPage.searchButton.click();
         //Thread.sleep(1000);
         WebElement searchField = driver.findElement(By.cssSelector("[data-test-id='search-input']"));
