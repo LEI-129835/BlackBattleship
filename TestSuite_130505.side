@@ -1,0 +1,191 @@
+{
+  "id": "ce249250-7c9a-488f-bac1-2909206623bb",
+  "version": "2.0",
+  "name": "TestSuite_130505",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [{
+    "id": "931984c9-2658-42ff-b0ae-ae4dd3cde9fd",
+    "name": "UserStoryTest1",
+    "commands": [{
+      "id": "8e0a7a08-76f9-4690-b8a5-7d9df8ecd25f",
+      "comment": "Abre a página do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "df3e0513-dd71-4c8b-b645-063944ac0cc1",
+      "comment": "Define o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "788x782",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9d5597b3-183c-4ad6-997a-427491f4623f",
+      "comment": "Clica em Play vs robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9eff2c5e-e225-43d8-aaee-42474e5cecdc",
+      "comment": "Escreve o nickname Pedra",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Pedra"
+    }, {
+      "id": "8133731c-7ebf-4f29-8f48-998380d921fc",
+      "comment": "Confirma o nickname com Continue",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "36248c26-7820-4a0b-bec6-226161a405c9",
+    "name": "UserStoryTest2",
+    "commands": [{
+      "id": "29a8bc31-372e-4eef-892b-107badf8eb94",
+      "comment": "Abre a página do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "323d3eed-ac16-49e3-bae9-599dc0356230",
+      "comment": "Define o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "816x816",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "842aa85a-e2b9-450e-8c49-adfd2f61b201",
+      "comment": "Clica em Play vs robot para iniciar uma partida contra o robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "4a2b317c-3ccf-4630-a569-f21357fc0c36",
+    "name": "UserStoryTest3",
+    "commands": [{
+      "id": "75c9a7f4-cc69-4eb8-8d78-62553b816213",
+      "comment": "Abre a página do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3e80b55e-c1a8-4f95-a904-01383d3d5f1e",
+      "comment": "Define o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "816x816",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "52761765-ace7-4090-8c4f-243eec3f4fe9",
+      "comment": "Clica no botão para criar uma sala privada",
+      "command": "click",
+      "target": "css=.w-100:nth-child(1) > .btn-lg .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) > .btn-lg .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "b0b54b69-873c-4817-90e3-020262667955",
+    "name": "UserStoryTest4",
+    "commands": [{
+      "id": "2b2cefa6-bf5a-468e-996b-93b1441d87f7",
+      "comment": "Abre a página do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "77556bbb-006d-4c47-9eae-6fde2306f8d7",
+      "comment": "Define o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "816x816",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "efe74a71-7d27-4017-95c4-361a678fa1e5",
+      "comment": "Clica em Play online para procurar um jogador aleatório",
+      "command": "click",
+      "target": "css=.fw-normal:nth-child(2)",
+      "targets": [
+        ["css=.fw-normal:nth-child(2)", "css:finder"],
+        ["xpath=//span/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "671945bf-63a6-4104-b222-ceb558da661b",
+    "name": "UserStoryTest6",
+    "commands": [{
+      "id": "9b8e7989-7f50-4cf3-9f13-bf90b4173400",
+      "comment": "Abre a página do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4620be35-2031-42f0-98ed-d3d025b79f8c",
+      "comment": "Define o tamanho da janela do browser",
+      "command": "setWindowSize",
+      "target": "816x816",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f3085bbd-6e05-4ae5-8119-46164026f90f",
+      "comment": "Clica em Play vs robot para iniciar uma partida",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4562922a-3740-4c4d-95cf-33dd854fba53",
+      "comment": "Clica numa posição do tabuleiro adversário para disparar",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "ddcbb10e-a33e-4b09-96a2-fee2f62bdb9e",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": [],
+  "plugins": []
+}
