@@ -159,6 +159,52 @@
       "targets": [],
       "value": ""
     }]
+  }, {
+    "id": "8c6942ad-d632-4025-a668-e0c038c655c0",
+    "name": "UserStoryTest14",
+    "commands": [{
+      "id": "7ed28809-fbb7-46ce-b97b-a41a15f41ba6",
+      "comment": "Abri o jogo Battleship Online",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7f9c880c-c2a9-4300-baf2-90cca1b1cfa0",
+      "comment": "Defini o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "945x1012",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9725f772-cd8d-4126-873f-e617e6dfe0d2",
+      "comment": "Esperei que a página carregasse",
+      "command": "pause",
+      "target": "2000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1505526a-c296-42af-9cc0-3a31d201f1f4",
+      "comment": "Cliquei em See all para ver o ranking completo",
+      "command": "click",
+      "target": "linkText=See all",
+      "targets": [
+        ["linkText=See all", "linkText"],
+        ["css=.text-end:nth-child(2) > .btn", "css:finder"],
+        ["xpath=//a[contains(text(),'See all')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '/en/t/AcHxS-H94')]", "xpath:href"],
+        ["xpath=//div[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'See all')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "59826e94-434a-419c-a2f5-123372db6e06",
+      "comment": "Esperei pela lista do ranking",
+      "command": "pause",
+      "target": "2000",
+      "targets": [],
+      "value": ""
+    }]
   }],
   "suites": [{
     "id": "22df6103-8f6e-464a-9df2-e26aa2f273b7",
