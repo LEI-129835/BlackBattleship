@@ -83,6 +83,82 @@
       ],
       "value": ""
     }]
+  }, {
+    "id": "2ef199cc-37cf-4979-bf8d-07e4c329ff56",
+    "name": "UserStoryTest13",
+    "commands": [{
+      "id": "7899638f-32f6-48f0-9f15-701a98fc8198",
+      "comment": "Abri o jogo Battleship Online",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b0663dd2-2e6b-40c3-a64e-a83a92bbf7da",
+      "comment": "Defini o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "945x1012",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8cba12ff-a903-4a62-86fd-b715a7ecb4ed",
+      "comment": "Cliquei em Play vs robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fe404064-efde-4bf6-a78b-5530760c281f",
+      "comment": "Esperei que a partida carregasse",
+      "command": "pause",
+      "target": "5000",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4aa7722c-fe68-47ff-97f4-30321c2c52fa",
+      "comment": "Cliquei na caixa de mensagem do chat",
+      "command": "click",
+      "target": "id=mat-input-serverApp0",
+      "targets": [
+        ["id=mat-input-serverApp0", "id"],
+        ["css=#mat-input-serverApp0", "css:finder"],
+        ["xpath=//textarea[@id='mat-input-serverApp0']", "xpath:attributes"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3eb10fb3-2275-4d7c-b58c-dc593b377796",
+      "comment": "Escrevi a mensagem",
+      "command": "type",
+      "target": "id=mat-input-serverApp0",
+      "targets": [
+        ["id=mat-input-serverApp0", "id"],
+        ["css=#mat-input-serverApp0", "css:finder"],
+        ["xpath=//textarea[@id='mat-input-serverApp0']", "xpath:attributes"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": "Boa Sorte"
+    }, {
+      "id": "0b8f2d2d-a0e0-4e19-aaf3-06e3f71ce2ce",
+      "comment": "Cliquei no botão de enviar",
+      "command": "click",
+      "target": "css=.bg-secondary > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.bg-secondary > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//form/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "33e24356-23ed-4d3f-8656-ab79bd20bfb8",
+      "comment": "Esperei ver a msg no chat",
+      "command": "pause",
+      "target": "5000",
+      "targets": [],
+      "value": ""
+    }]
   }],
   "suites": [{
     "id": "22df6103-8f6e-464a-9df2-e26aa2f273b7",
