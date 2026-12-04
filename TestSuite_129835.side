@@ -205,6 +205,41 @@
       "targets": [],
       "value": ""
     }]
+  }, {
+    "id": "92e83bf6-f2a3-4c13-a4d7-9f80bb448558",
+    "name": "UserStoryTest15",
+    "commands": [{
+      "id": "1f9efb98-6f7b-4e7b-b382-11cdbd044cba",
+      "comment": "Abri o jogo Battleship Online",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0b3f9621-2c0b-41c8-87b3-b5806d5c4b71",
+      "comment": "Defini o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "945x1012",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0c917d83-32d6-4bb7-a27e-d4baa9faaa0f",
+      "comment": "Cliquei em Create tournament",
+      "command": "click",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "14163ee0-464b-4f0c-877b-77e3116559b2",
+      "comment": "Esperei pela página do Torneio ",
+      "command": "pause",
+      "target": "2000",
+      "targets": [],
+      "value": ""
+    }]
   }],
   "suites": [{
     "id": "22df6103-8f6e-464a-9df2-e26aa2f273b7",
