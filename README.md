@@ -26,7 +26,7 @@ Jogo testado: Battleship Online (https://papergames.io/en/battleship)
 | US9 | Como jogador, quero saber quem ganhou no fim da partida e ver o resultado (ex.: 1-0). |
 | US10 | Como jogador, quero ver o meu nível e a recompensa ganha no fim da partida. |
 | US11 | Como jogador, quero voltar a jogar com a opção "Play again" para fazer outra partida de seguida. |
-| US12 | Como jogador, quero sair da sala com a opção "Leave room" quando já não quiser jogar. |
+| US12 | Como jogador, quero abortar uma partida em curso com a opção "Abort game" (e confirmar) para sair do jogo quando já não quiser continuar. |
 | US13 | Como jogador, quero enviar mensagens e emojis no chat da sala para comunicar com o adversário. |
 | US14 | Como jogador, quero consultar o ranking dos melhores jogadores para me comparar com os outros. |
 | US15 | Como organizador, quero criar um torneio ("Create tournament") para competir com vários jogadores. |
