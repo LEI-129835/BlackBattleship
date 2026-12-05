@@ -1,0 +1,426 @@
+{
+  "id": "23300538-0bab-47bb-912a-11764d6ed459",
+  "version": "2.0",
+  "name": "TestSuite_129857",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "2535481e-3542-4f81-be14-2ff1d3d41101",
+    "name": "UserStory7",
+    "commands": [{
+      "id": "9edf05a9-29df-4e10-91c0-490c11d882a4",
+      "comment": "",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0e21b6c6-4b83-4df8-a66f-eb248c7613ce",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "842x923",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c94a4c3c-d886-4001-b756-b348a734705f",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(1) > .btn-lg .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) > .btn-lg .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4a19fa5c-7c22-4ab2-84f8-cb273e28f709",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0f343537-b1f4-4767-b25f-7db2c6264154",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e4fce2ed-eb3f-493d-8b6d-72abfa6c9035",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bf3703ee-4766-4734-9016-5d34c397d8f7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "556f410d-88c7-4998-b54d-138da11d228d",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.hit:nth-child(1) > .particle:nth-child(2)",
+      "targets": [
+        ["css=.hit:nth-child(1) > .particle:nth-child(2)", "css:finder"],
+        ["xpath=//table[@id='board_ai-1796472960209-2yyid9']/tr[6]/td[5]/div/div[2]", "xpath:idRelative"],
+        ["xpath=//tr[6]/td[5]/div/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "d9441571-6f6f-47c5-9f8e-9d9a95505e35",
+    "name": "UserStory8",
+    "commands": [{
+      "id": "7d0b5385-df1a-4756-b4b3-b9baa4c9526b",
+      "comment": "",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "41630aa0-8862-4c42-9d96-c3327469812a",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "842x458",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bd80aba3-eae4-4613-96c5-6fd22a86175f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Battleship']", "xpath:img"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "58634458-6bc8-4cb3-a71d-b1497235a941",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "42cd4cfd-1e3e-4630-80eb-8993e0d421db",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.text-white > .ng-star-inserted > span:nth-child(1)",
+      "targets": [
+        ["css=.text-white > .ng-star-inserted > span:nth-child(1)", "css:finder"],
+        ["xpath=//app-timer/span", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "b7e01731-67e8-4686-8c82-1aa059574b51",
+    "name": "UserStory9",
+    "commands": [{
+      "id": "da2307dc-42bd-456d-97b7-b77182e41194",
+      "comment": "",
+      "command": "open",
+      "target": "/en/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "233221e4-e795-47e7-822b-27eda98491e5",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "824x923",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "641b9f9f-ee75-484d-b58b-be4ae541d61b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.game-item:nth-child(1) .img-fluid",
+      "targets": [
+        ["css=.game-item:nth-child(1) .img-fluid", "css:finder"],
+        ["xpath=//img[@alt='Battleship']", "xpath:img"],
+        ["xpath=//img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d8b31196-a83d-42ec-b259-39b05e001bc8",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d1faa892-2bd8-493d-ac50-5f2e3b18116d",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "83af7d1c-d69b-4d05-8c32-e6f76aa75eb7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "191e5a1f-766e-47df-98e9-3c3eb4f85d08",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.scrollable-flex",
+      "targets": [
+        ["css=.scrollable-flex", "css:finder"],
+        ["xpath=//pg-game-stage/div/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "7019cfe5-4623-49f3-8c2b-fea88851ca54",
+    "name": "UserStory10",
+    "commands": [{
+      "id": "4584829e-9b1e-499d-b9b2-1fd1b73fdc56",
+      "comment": "",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d41949cf-2a63-4e32-bbeb-49fb0cdc6d7a",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "824x923",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8199bbbd-3430-43ca-aab8-efacf7620b02",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5605864c-db45-455b-a794-13bb299f3372",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4b9b9d36-5fb0-465a-b62c-b8a4692f77f9",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .front > .ng-fa-icon",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front > .ng-fa-icon", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/fa-icon", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "19cf1ed9-0b68-4c3e-a62a-bc856f02654b",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .front > .ng-fa-icon",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front > .ng-fa-icon", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/fa-icon", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3c6378ad-2ba8-4052-9910-46bbfb26ea5d",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "28c2e25c-8193-4cae-937c-46c5227c72ed",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "332f8932-53ec-4cd0-8865-6bd5bd5478d2",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "dfe06a4f-7ffa-425c-bea9-96d1e27a9b77",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "32d15364-378b-4720-a090-1a9bc53da3f7",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "796d304f-5417-472c-8fe9-86ed52f27af5",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "5c5c1a82-13cc-400a-be3b-0852c634733b",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.progress-bar",
+      "targets": [
+        ["css=.progress-bar", "css:finder"],
+        ["xpath=//app-experience-meter/div/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "86dd5251-1e8c-4671-a224-cd4174632ab2",
+    "name": "UserStory11",
+    "commands": [{
+      "id": "83d18e20-cf7c-433f-84ea-3d72833bcf2a",
+      "comment": "",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a773da84-795c-4d39-95c2-5e302dd4bb5a",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "824x923",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1b52a720-78b5-4d6a-a670-8dbd416a5861",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .front > .ng-fa-icon",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front > .ng-fa-icon", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/fa-icon", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9d88f010-950e-470d-b816-7374d8290cb1",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .front > .ng-fa-icon",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front > .ng-fa-icon", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/fa-icon", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2114d232-aa87-469c-b613-0474faab1357",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.me-2 > .fa-robot",
+      "targets": [
+        ["css=.me-2 > .fa-robot", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "68652804-87a0-4397-b99c-2c19267052c7",
+      "comment": "",
+      "command": "mouseDown",
+      "target": "css=.me-2 > .fa-robot",
+      "targets": [
+        ["css=.me-2 > .fa-robot", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c7a55f2c-eb60-40d2-9ba0-b8c8b079b79f",
+      "comment": "",
+      "command": "mouseUp",
+      "target": "css=.w-100:nth-child(2) > .btn > .front > .ng-fa-icon",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front > .ng-fa-icon", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/fa-icon", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c8fd7b1b-bfca-4442-a262-95def32e159b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn > .front > .ng-fa-icon",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front > .ng-fa-icon", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/fa-icon", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b46aa3dc-05a0-4c17-a022-360ce57458c0",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=.front > .ng-star-inserted",
+      "targets": [
+        ["css=.front > .ng-star-inserted", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "c68a1dd5-d08d-4ab9-b417-f92a9e6232ab",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
