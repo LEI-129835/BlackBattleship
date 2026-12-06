@@ -1,0 +1,203 @@
+{
+  "id": "e269a0a7-0f66-4a3e-97f4-3eeaa4243ae9",
+  "version": "2.0",
+  "name": "TestSuite_129767",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [
+    {
+      "id": "513e5690-9fdf-4a03-9992-46190b4ba869",
+      "name": "UserStoryTest16",
+      "commands": [
+        {
+          "id": "0e9e98bd-2e3b-4b17-b38c-da3d19ed0a83",
+          "comment": "Abrir a página do Battleship no papergames.io",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5cc16abb-4a94-441a-95cb-5f8bf453f64a",
+          "comment": "Definir o tamanho da janela do browser",
+          "command": "setWindowSize",
+          "target": "550x691",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "551d03c6-a1ef-4405-b334-2c4e4e98c0e0",
+          "comment": "Abrir o menu lateral (botão das três barras)",
+          "command": "click",
+          "target": "css=.cdk-focused > .mat-mdc-button-touch-target",
+          "targets": [
+            [
+              "css=.cdk-focused > .mat-mdc-button-touch-target",
+              "css:finder"
+            ],
+            [
+              "xpath=//span/button/span[3]",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "3df7d0b4-5cec-430a-8a15-06a9c55d55f5",
+          "comment": "Clicar em \"Entrar\" para abrir o formulário de login",
+          "command": "click",
+          "target": "css=.btn-outline-dark",
+          "targets": [
+            [
+              "css=.btn-outline-dark",
+              "css:finder"
+            ],
+            [
+              "xpath=//button",
+              "xpath:position"
+            ],
+            [
+              "xpath=//button[contains(.,'Login')]",
+              "xpath:innerText"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "804c3b1f-7fa4-42e2-b2c5-c705f53d7122",
+          "comment": "Escrever o email no campo de login",
+          "command": "type",
+          "target": "id=mat-input-serverApp0",
+          "targets": [
+            [
+              "id=mat-input-serverApp0",
+              "id"
+            ],
+            [
+              "css=#mat-input-serverApp0",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='mat-input-serverApp0']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-sign-up-dialog/app-dialog-layout/div/section/div/div/app-sign-up/div/app-login-form/form/div[2]/mat-form-field/div/div/div[2]/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//input",
+              "xpath:position"
+            ]
+          ],
+          "value": "LOGIN_AQUI"
+        },
+        {
+          "id": "1b7da98c-b96c-4c95-b35e-2631646f65f5",
+          "comment": "Escrever a password no campo da password",
+          "command": "type",
+          "target": "id=mat-input-serverApp1",
+          "targets": [
+            [
+              "id=mat-input-serverApp1",
+              "id"
+            ],
+            [
+              "css=#mat-input-serverApp1",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='mat-input-serverApp1']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-sign-up-dialog/app-dialog-layout/div/section/div/div/app-sign-up/div/app-login-form/form/div[3]/mat-form-field/div/div/div[2]/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[3]/mat-form-field/div/div/div[2]/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "PASSWORD_AQUI"
+        },
+        {
+          "id": "6cf700e4-4dcd-4b6e-a656-ab21c03cd504",
+          "comment": "Carregar em Enter para submeter o login",
+          "command": "sendKeys",
+          "target": "id=mat-input-serverApp1",
+          "targets": [
+            [
+              "id=mat-input-serverApp1",
+              "id"
+            ],
+            [
+              "css=#mat-input-serverApp1",
+              "css:finder"
+            ],
+            [
+              "xpath=//input[@id='mat-input-serverApp1']",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-sign-up-dialog/app-dialog-layout/div/section/div/div/app-sign-up/div/app-login-form/form/div[3]/mat-form-field/div/div/div[2]/input",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//div[3]/mat-form-field/div/div/div[2]/input",
+              "xpath:position"
+            ]
+          ],
+          "value": "${KEY_ENTER}"
+        },
+        {
+          "id": "137a3ef5-9c1c-4e1d-b9dc-c7bd4b16eed7",
+          "comment": "Verificar que o nome do utilizador aparece no topo (sessão iniciada)",
+          "command": "assertElementPresent",
+          "target": "css=.ms-2 > .text-truncate",
+          "targets": [
+            [
+              "css=.ms-2 > .text-truncate",
+              "css:finder"
+            ],
+            [
+              "xpath=//span/div/div",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "74479032-537b-4c2b-a9bc-6ec38f9a14cd",
+          "comment": "Verificar que o nome mostrado é o do utilizador autenticado",
+          "command": "assertText",
+          "target": "css=.ms-2 > .text-truncate",
+          "targets": [
+            [
+              "css=.ms-2 > .text-truncate",
+              "css:finder"
+            ],
+            [
+              "xpath=//span/div/div",
+              "xpath:position"
+            ]
+          ],
+          "value": "NOME_UTILIZADOR_AQUI"
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "9a94749b-d989-4bc9-a1ed-0ea1eb86aa13",
+      "name": "Default Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": []
+    }
+  ],
+  "urls": [
+    "https://papergames.io/"
+  ],
+  "plugins": []
+}
