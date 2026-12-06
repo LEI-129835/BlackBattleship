@@ -28,15 +28,15 @@
           "id": "551d03c6-a1ef-4405-b334-2c4e4e98c0e0",
           "comment": "Abrir o menu lateral (botão das três barras)",
           "command": "click",
-          "target": "css=.cdk-focused > .mat-mdc-button-touch-target",
+          "target": "xpath=//span/button/span[3]",
           "targets": [
-            [
-              "css=.cdk-focused > .mat-mdc-button-touch-target",
-              "css:finder"
-            ],
             [
               "xpath=//span/button/span[3]",
               "xpath:position"
+            ],
+            [
+              "css=.cdk-focused > .mat-mdc-button-touch-target",
+              "css:finder"
             ]
           ],
           "value": ""
@@ -45,7 +45,7 @@
           "id": "3df7d0b4-5cec-430a-8a15-06a9c55d55f5",
           "comment": "Clicar em \"Entrar\" para abrir o formulário de login",
           "command": "click",
-          "target": "css=.btn-outline-dark",
+          "target": "xpath=//button[contains(.,'Login')]",
           "targets": [
             [
               "css=.btn-outline-dark",
@@ -182,6 +182,407 @@
             ]
           ],
           "value": "NOME_UTILIZADOR_AQUI"
+        }
+      ]
+    },
+    {
+      "id": "ae36517c-21b7-4ef3-9172-144595fb30bb",
+      "name": "UserStoryTest17",
+      "commands": [
+        {
+          "id": "2c822f69-2314-4c07-8ddd-a3b0118d59f3",
+          "comment": "Abrir a página do Battleship no papergames.io",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "155141b7-e49b-460f-b68a-bb6e2a22ad68",
+          "comment": "Definir o tamanho da janela do browser",
+          "command": "setWindowSize",
+          "target": "550x691",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "06af4504-d357-4593-915b-69f7d3d81291",
+          "comment": "Clicar em jogar contra o robot (os navios são posicionados automaticamente)",
+          "command": "click",
+          "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+          "targets": [
+            [
+              "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+              "css:finder"
+            ],
+            [
+              "xpath=//app-juicy-button[2]/button/span[2]/span",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "cc4d7eef-a236-4ec8-a898-8462f35e8add",
+          "comment": "Esperar que apareça o campo do nickname (jogador sem conta)",
+          "command": "waitForElementVisible",
+          "target": "css=.input-xl",
+          "targets": [],
+          "value": "10000"
+        },
+        {
+          "id": "7f83c0a4-87ba-400e-a376-cfad0d409d82",
+          "comment": "Escrever o nickname do jogador convidado (via script, por causa de um bug do Selenium IDE no Firefox)",
+          "command": "executeScript",
+          "target": "const el = document.querySelector('.input-xl'); el.value = 'Tester129767'; el.dispatchEvent(new Event('input', {bubbles: true}));",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "41497675-d219-40ad-a7d1-40a4ac3e8e88",
+          "comment": "Confirmar o nickname (Continue)",
+          "command": "click",
+          "target": "css=.p-3 > .btn",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "dc166d23-fae9-434c-aa11-69e323b0fda8",
+          "comment": "Esperar que a partida comece e apareça a barra de armas",
+          "command": "waitForElementVisible",
+          "target": "id=player_weapons",
+          "targets": [],
+          "value": "30000"
+        },
+        {
+          "id": "66b59197-91b4-4925-b690-87abc576effd",
+          "comment": "Escolher a bomba com radiação na barra de armas",
+          "command": "click",
+          "target": "xpath=//div[@id='player_weapons']/button[img[@alt='missile']]/img",
+          "targets": [
+            [
+              "xpath=//div[@id='player_weapons']/button[img[@alt='missile']]/img",
+              "xpath:custom"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "f49bad79-4880-49f8-9f4b-b9cf4d19d8cb",
+          "comment": "Verificar que a bomba com radiação ficou selecionada",
+          "command": "assertElementPresent",
+          "target": "xpath=//div[@id='player_weapons']/button[contains(@class,'is-selected')]/img[@alt='missile']",
+          "targets": [
+            [
+              "xpath=//div[@id='player_weapons']/button[contains(@class,'is-selected')]/img[@alt='missile']",
+              "xpath:custom"
+            ]
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "8dce8d01-d8d3-4407-af7b-572b2bd1b144",
+      "name": "UserStoryTest18",
+      "commands": [
+        {
+          "id": "677b24c0-90f2-4680-a397-d0613e87ad1e",
+          "comment": "Abrir a página do Battleship no papergames.io",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "8b780bbe-ef2f-44c5-94dc-d8b76d04d0c8",
+          "comment": "Definir o tamanho da janela do browser",
+          "command": "setWindowSize",
+          "target": "550x691",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "e4da33de-8ee4-43ae-a063-fa5339cdef3e",
+          "comment": "Clicar em jogar contra o robot (os navios são posicionados automaticamente)",
+          "command": "click",
+          "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+          "targets": [
+            [
+              "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+              "css:finder"
+            ],
+            [
+              "xpath=//app-juicy-button[2]/button/span[2]/span",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "5f06ff87-8111-4603-90b6-dc36b1a9381d",
+          "comment": "Esperar que apareça o campo do nickname (jogador sem conta)",
+          "command": "waitForElementVisible",
+          "target": "css=.input-xl",
+          "targets": [],
+          "value": "10000"
+        },
+        {
+          "id": "58fb08dd-ceb0-4ace-b1ef-50ed8ebe9924",
+          "comment": "Escrever o nickname do jogador convidado (via script, por causa de um bug do Selenium IDE no Firefox)",
+          "command": "executeScript",
+          "target": "const el = document.querySelector('.input-xl'); el.value = 'Tester129767'; el.dispatchEvent(new Event('input', {bubbles: true}));",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c4a675ea-0ddd-4943-8f8e-694353d06468",
+          "comment": "Confirmar o nickname (Continue)",
+          "command": "click",
+          "target": "css=.p-3 > .btn",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "46fbb477-4d84-41b3-84cb-5456d0e5cc42",
+          "comment": "Esperar que a partida comece e apareça a barra de armas",
+          "command": "waitForElementVisible",
+          "target": "id=player_weapons",
+          "targets": [],
+          "value": "30000"
+        },
+        {
+          "id": "d0db1270-924a-444d-8fa6-e06f632716fa",
+          "comment": "Verificar que restam 2 bombas com radiação",
+          "command": "assertText",
+          "target": "xpath=//div[@id='player_weapons']/button[img[@alt='missile']]/span",
+          "targets": [
+            [
+              "xpath=//div[@id='player_weapons']/button[img[@alt='missile']]/span",
+              "xpath:custom"
+            ]
+          ],
+          "value": "2"
+        },
+        {
+          "id": "13a90d3e-e142-48ee-b785-cc37a5605b0b",
+          "comment": "Verificar que restam 0 explosões em cogumelo",
+          "command": "assertText",
+          "target": "xpath=//div[@id='player_weapons']/button[img[@alt='nuclear-bomb']]/span",
+          "targets": [
+            [
+              "xpath=//div[@id='player_weapons']/button[img[@alt='nuclear-bomb']]/span",
+              "xpath:custom"
+            ]
+          ],
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "id": "15b066d0-ebd1-429e-9e09-4996cbf13e88",
+      "name": "UserStoryTest19",
+      "commands": [
+        {
+          "id": "4f56112f-a7b6-49d0-89f8-791289daf8f2",
+          "comment": "Abrir a página do Battleship no papergames.io",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "63252781-8f67-4867-b3a0-eac3c8252541",
+          "comment": "Definir o tamanho da janela do browser",
+          "command": "setWindowSize",
+          "target": "550x691",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "b9b39269-c8ac-423f-b697-f32eadaeb184",
+          "comment": "Clicar em jogar contra o robot (os navios são posicionados automaticamente)",
+          "command": "click",
+          "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+          "targets": [
+            [
+              "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+              "css:finder"
+            ],
+            [
+              "xpath=//app-juicy-button[2]/button/span[2]/span",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "59fab2b0-f2c8-467d-a587-7862f0d96a88",
+          "comment": "Esperar que apareça o campo do nickname (jogador sem conta)",
+          "command": "waitForElementVisible",
+          "target": "css=.input-xl",
+          "targets": [],
+          "value": "10000"
+        },
+        {
+          "id": "bd876280-9a70-4387-94bc-d9964bc3ec3c",
+          "comment": "Escrever o nickname do jogador convidado (via script, por causa de um bug do Selenium IDE no Firefox)",
+          "command": "executeScript",
+          "target": "const el = document.querySelector('.input-xl'); el.value = 'Tester129767'; el.dispatchEvent(new Event('input', {bubbles: true}));",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "204309bb-d07b-4d72-800f-effda07c4978",
+          "comment": "Confirmar o nickname (Continue)",
+          "command": "click",
+          "target": "css=.p-3 > .btn",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "e22d1f8a-cf6a-4224-986c-5168f6476f72",
+          "comment": "Esperar que a partida comece e apareça a barra de armas",
+          "command": "waitForElementVisible",
+          "target": "id=player_weapons",
+          "targets": [],
+          "value": "30000"
+        },
+        {
+          "id": "8463457d-92ee-4507-ba52-790f0ea49fbd",
+          "comment": "Disparar o míssil normal sobre a casa (3,3) do tabuleiro adversário",
+          "command": "click",
+          "target": "css=table[id^='board_ai'] .cell-3-3",
+          "targets": [
+            [
+              "css=table[id^='board_ai'] .cell-3-3",
+              "css:custom"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "f32ae7d7-1c49-42ff-85c0-ecbd3bfb3aef",
+          "comment": "Verificar que a casa (3,3) deixou de estar vazia (ficou marcada com o resultado do tiro)",
+          "command": "waitForElementNotPresent",
+          "target": "css=table[id^='board_ai'] .cell-3-3 .intersection",
+          "targets": [
+            [
+              "css=table[id^='board_ai'] .cell-3-3 .intersection",
+              "css:custom"
+            ]
+          ],
+          "value": "5000"
+        }
+      ]
+    },
+    {
+      "id": "44352751-9177-4bfa-85fa-704e27dbae7d",
+      "name": "UserStoryTest20",
+      "commands": [
+        {
+          "id": "03ee9b89-8a3c-4a54-8977-e013b4ea6854",
+          "comment": "Abrir a página do Battleship no papergames.io",
+          "command": "open",
+          "target": "https://papergames.io/en/battleship",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "723c0b61-9ea6-4fbe-8374-388598ec7abe",
+          "comment": "Definir o tamanho da janela do browser",
+          "command": "setWindowSize",
+          "target": "550x691",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "023a31f0-f8bd-4c90-9f6d-60c134486284",
+          "comment": "Clicar em jogar contra o robot (os navios são posicionados automaticamente)",
+          "command": "click",
+          "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+          "targets": [
+            [
+              "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+              "css:finder"
+            ],
+            [
+              "xpath=//app-juicy-button[2]/button/span[2]/span",
+              "xpath:position"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "87e01add-379d-4d12-8538-f171fbb99011",
+          "comment": "Esperar que apareça o campo do nickname (jogador sem conta)",
+          "command": "waitForElementVisible",
+          "target": "css=.input-xl",
+          "targets": [],
+          "value": "10000"
+        },
+        {
+          "id": "d6711052-7d3e-4217-8f8f-ff7be8ea2f45",
+          "comment": "Escrever o nickname do jogador convidado (via script, por causa de um bug do Selenium IDE no Firefox)",
+          "command": "executeScript",
+          "target": "const el = document.querySelector('.input-xl'); el.value = 'Tester129767'; el.dispatchEvent(new Event('input', {bubbles: true}));",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cb777bd0-6fc5-4ac8-8ad6-bd911a00512a",
+          "comment": "Confirmar o nickname (Continue)",
+          "command": "click",
+          "target": "css=.p-3 > .btn",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "9271c944-0d1c-4900-aee1-09384ff81cfe",
+          "comment": "Esperar que a partida comece e apareça a barra de armas",
+          "command": "waitForElementVisible",
+          "target": "id=player_weapons",
+          "targets": [],
+          "value": "30000"
+        },
+        {
+          "id": "7ad99f66-694b-4940-ab01-f26f1fc62be9",
+          "comment": "Escolher a bomba com radiação na barra de armas",
+          "command": "click",
+          "target": "xpath=//div[@id='player_weapons']/button[img[@alt='missile']]/img",
+          "targets": [
+            [
+              "xpath=//div[@id='player_weapons']/button[img[@alt='missile']]/img",
+              "xpath:custom"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "2418484c-67ad-40c7-86da-b4b2802cba44",
+          "comment": "Disparar a bomba sobre a casa (4,4), no meio do tabuleiro",
+          "command": "click",
+          "target": "css=table[id^='board_ai'] .cell-4-4",
+          "targets": [
+            [
+              "css=table[id^='board_ai'] .cell-4-4",
+              "css:custom"
+            ]
+          ],
+          "value": ""
+        },
+        {
+          "id": "50d32f6d-4564-499a-99bc-607ae47aebb9",
+          "comment": "Verificar que passou a restar 1 bomba com radiação",
+          "command": "assertText",
+          "target": "xpath=//div[@id='player_weapons']/button[img[@alt='missile']]/span",
+          "targets": [
+            [
+              "xpath=//div[@id='player_weapons']/button[img[@alt='missile']]/span",
+              "xpath:custom"
+            ]
+          ],
+          "value": "1"
         }
       ]
     }
