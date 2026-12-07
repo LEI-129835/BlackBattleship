@@ -9,6 +9,7 @@ Ficha laboratorial nº 5, Engenharia de Software, ISCTE (2026/2027).
 - 129857
 - 130505
 
+Vídeo de demonstração:  https://youtu.be/WEf6lNauObk
 ## Product Backlog
 
 Jogo testado: Battleship Online (https://papergames.io/en/battleship)
